@@ -88,3 +88,9 @@ The app will open in your browser at `http://localhost:8501`
 - **Storage**: 15GB free space (for model + dependencies).
 - **OS**: Linux, Windows, or Mac.
 - **Note**: With 8GB VRAM, some layers will offload to RAM automatically.
+
+## My Contribution
+- Enhanced the project with cybersecurity-focused improvements and secure design principles  
+- Designed an air-gapped architecture for high-security environments ensuring data confidentiality  
+- Performed vulnerability assessment and penetration testing (VAPT) and applied threat modeling  
+- Improved AI-based document generation to maintain consistency across multiple files  
